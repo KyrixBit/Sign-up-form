@@ -1,0 +1,9 @@
+main{
+    display: flex;
+}
+.image-part {
+    width: 40%;
+}
+.form-part {
+    width: 60%;
+}
