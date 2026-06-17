@@ -1,9 +1,121 @@
-main{
+body, html{
+    margin: 0;
+    padding: 0;
+    background-color: #f2f3f4
+}
+* {
+    box-sizing: border-box;
+}
+main {
     display: flex;
 }
+.photo {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+}
 .image-part {
+    position: relative;
     width: 40%;
 }
+.background-color-image {
+    position: absolute;
+    top: 50%;left: 50%; transform: translate(-50%, -50%);
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.3);
+    width: 100%;
+    justify-content: center; align-items: center;
+    height: 150px;
+    overflow: hidden;
+}
+.odin-logo {
+    height: 150px;
+}
+.copyright-text {
+    color: whitesmoke;
+    position: absolute;
+    left: 50%; bottom: 1px;
+    transform: translateX(-50%) ;
+}
+a:hover {
+    color: rgb(0, 247, 25);
+}
+a:visited {
+    color: rgb(0, 255, 132);
+}
+.image-text {
+    margin: 0;
+    font-size: 100px; font-family: "Comic Sans MS", "Comic Sans", cursive;
+    color: whitesmoke;
+    line-height: 0.8;
+    transform: scaleY(1.6);
+}
 .form-part {
-    width: 60%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100vh;
+}
+.text-part{
+    max-width: 700px;
+    padding: 40px 0 40px 50px;
+}
+.form-text {
+    font-family: Arial, Helvetica, sans-serif; font-size: 20px;
+    margin: 0 0 15px 0;
+    font-weight: bold;
+}
+.form-span {
+    font-style: italic;
+}
+.form-color {
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    padding: 30px 0 30px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.title-form {
+    margin-left: 50px;
+}
+.row {
+    margin-left: 50px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 30px;
+}
+.field {
+    display: flex;
+    flex-direction: column;
+}
+.field input {
+    width: 250px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    outline: none;
+}
+.field input:focus {
+    border-color: blue;
+}
+.field input:invalid:not(:placeholder-shown) {
+    border-color: red;
+}
+.button-submit {
+    margin-left: 50px;
+    margin-top: 30px;
+    padding: 10px 40px;
+    background-color: #596b57;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    width: fit-content;
+}
+.already-text {
+    margin-left: 50px;
+    margin-top: 30px
 }
