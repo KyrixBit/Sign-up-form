@@ -7,64 +7,68 @@
     <title>Sign-Up Page</title>
 </head>
 <body>
-    <main>
-        <div class="image-part">
-            <img src="/Sign-up-form/sign-up images/photo-1585202900225-6d3ac20a6962.png" alt="A realistic photo of a fern">
-                <div class="background-color-image">
-                    <img src="sign-up images/odin-lined.png" alt="A modern logo">
-                    <p class="image-text">Odin</p>
-                </div>
-            <p>Photo by Halie West on Unplash</p>
+<main>
+    <div class="image-part">
+            <img class="photo" src="/Sign-up-form/sign-up images/photo-1585202900225-6d3ac20a6962.png" alt="A realistic photo of a fern">
+            <div class="background-color-image">
+                <img src="sign-up images/odin-lined.png" class="odin-logo" alt="A modern logo">
+                <p class="image-text">ODIN</p>
+            </div>
+        <p class="copyright-text">Photo by <a href="https://unsplash.com/pt-br/@haliewestphoto">Halie West</a> on <a href="https://unsplash.com/pt-br">Unplash</a></p>
+    </div>
+
+    <div class="form-part">
+        <div class="text-part">
+            <p class="form-text">This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.</p>
+            <p class="form-text">Sign up <span class="form-span">now</span> to get started</p>
+            <p class="form-text">You <span class="form-span">know</span> you want to.</p>
         </div>
 
-        <div class="form-part">
-            <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.</p>
-            <p>Sign up <span>now</span> to get started</p>
-            <p>You <span>know</span> you want to</p>
-
+        <div class="form-color">
             <form>
-                <h2>Let's do this!</h2>
+                <h2 class="title-form">Let's do this!</h2>
                 <div class="row">
                     <div class="field">
                         <label>First Name</label>
-                        <input type="text" placeholder="Bob">
+                        <input type="text" placeholder="Bob" required>
                     </div>
                     <div class="field">
                         <label>Last Name</label>
-                        <input type="text" placeholder="Smith">
+                        <input type="text" placeholder="Smith" required>
                     </div>
                 </div>
 
                 <div class="row">
                     <div class="field">
                         <label>E-mail</label>
-                        <input type="email" placeholder="anything@something.com">
+                        <input type="email" placeholder="anything@something.com" required>
                     </div>
                 
                     <div class="field">
                         <label>Phone Number</label>
-                        <input type="tel" placeholder="123456789">
+                        <input type="tel" placeholder="123456789" required>
                     </div>
                 </div>
 
                 <div class="row">
                     <div class="field">
                         <label>Password</label>
-                        <input type="password" placeholder="****">
+                        <input type="password" placeholder="****" required>
                     </div>
 
                     <div class="field">
                         <label>Confirm Password</label>
-                        <input type="password" placeholder="****">
+                        <input type="password" placeholder="****" required>
                     </div>
                 </div>
             </form>
-
-            <button type="submit">Create Account</button>
-
-            <p>Already have an account? <a href="">Log in</a></p>
         </div>
 
-    </main>
+        <button  class="button-submit" type="submit">Create Account</button>
+
+        <p class="already-text">Already have an account? <a href="">Log in</a></p>
+    </div>
+
+</main>
 </body>
 </html>
